@@ -1,5 +1,4 @@
 [misc]
-skip_notify = false
 cleanup = true
 first = [
   "system",
